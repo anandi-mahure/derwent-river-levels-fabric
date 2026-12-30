@@ -1,0 +1,4 @@
+# Fabric already has PySpark. These are for local runs, tests and CI.
+pyspark==3.5.3
+pytest>=8
+ruff>=0.6
