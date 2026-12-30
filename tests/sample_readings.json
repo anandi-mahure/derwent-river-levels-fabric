@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "dateTime": "2026-12-01T09:30:00Z",
+      "measure": "http://environment.data.gov.uk/flood-monitoring/id/measures/4011-level-stage-i-15_min-mASD",
+      "value": 0.52
+    },
+    {
+      "dateTime": "2026-12-01T09:15:00Z",
+      "measure": "http://environment.data.gov.uk/flood-monitoring/id/measures/4011-level-stage-i-15_min-mASD"
+    },
+    {
+      "dateTime": "2026-12-01T09:00:00Z",
+      "measure": "http://environment.data.gov.uk/flood-monitoring/id/measures/4011-level-stage-i-15_min-mASD",
+      "value": 0.0
+    }
+  ]
+}
