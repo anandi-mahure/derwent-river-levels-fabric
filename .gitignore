@@ -1,0 +1,19 @@
+# Downloaded data
+data/
+
+# Python and Spark
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Secrets: never commit
+.env
+*.pem
+
+# Power BI local cache
+**/.pbi/
